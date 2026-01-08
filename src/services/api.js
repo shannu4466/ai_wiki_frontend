@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://ai-wiki-backend-a9tt.onrender.com";
 
 export async function generateQuiz(url) {
   const response = await fetch(`${API_BASE_URL}/generate_quiz`, {
